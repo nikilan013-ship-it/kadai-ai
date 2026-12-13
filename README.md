@@ -4,9 +4,9 @@
 
 One panel for small Indian sellers on Flipkart, Amazon.in, Meesho and Shopify. It runs on your own Windows PC, and your orders, keys and accounts stay there.
 
-**[Download for Windows](https://github.com/nikilan013-ship-it/kadai-ai/releases/latest)** · Windows 10 or 11, 64-bit
+**[Download for Windows](https://valuecompanies.in/download)** · Windows 10 or 11, 64-bit · [Website with install steps](https://valuecompanies.in)
 
-![The Today screen of a new install](images/today.png)
+![The Today screen, with sample orders](images/today.png)
 
 ## Please read first
 
@@ -19,10 +19,10 @@ One panel for small Indian sellers on Flipkart, Amazon.in, Meesho and Shopify. I
 
 | Area | What you get |
 | --- | --- |
-| Orders | All channels in one list, labels, packing station with video, returns, claims |
+| Orders | All channels in one list, labels, packing station with video, returns, claims, missing money and shipping charge alerts |
 | Products | Listings, stock sync, warehouse bins, photos, EAN barcodes, box and card design |
 | Accounts | GST invoices, purchases, bank matching, GSTR working, profit per order |
-| Marketing | Ads, keywords, Shopify store design, short videos, sale events |
+| Marketing | Ads, keywords, Shopify store design, sale events |
 | Customers | WhatsApp and email inbox, leads |
 | Seller tabs | Amazon, Flipkart, Meesho, Shopify or any other seller site in one window. Reports you download there are brought in |
 | Community | Rooms and encrypted private chats with other sellers, if you choose to join |
